@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T16:59:01Z",
+ "generated": "2026-11-29T17:00:00Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -268,6 +268,78 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0a125829223.jpg?v=1795822183"
+    }
+   ]
+  },
+  {
+   "id": "15665024139552",
+   "handle": "calla-lilies-sunset-art-print-gravel-gum",
+   "title": "Calla Lilies Sunset Art Print - Gravel & Gum",
+   "caption": "White calla lilies on a clifftop in front of a blazing pink and gold sunset over the ocean, Bass Coast, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-29T22:42:44+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c0f63cb46b.jpg?v=1795952495",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0c0f63cba4d.jpg?v=1795952495"
+   ],
+   "variants": [
+    {
+     "id": "68656123773216",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c0f63cb46b.jpg?v=1795952495"
+    },
+    {
+     "id": "68656123805984",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0c0f63cba4d.jpg?v=1795952495"
+    }
+   ]
+  },
+  {
+   "id": "15665024303392",
+   "handle": "calla-lilies-sunset-canvas-print-gravel-gum",
+   "title": "Calla Lilies Sunset Canvas Print - Gravel & Gum",
+   "caption": "White calla lilies on a clifftop in front of a blazing pink and gold sunset over the ocean, Bass Coast, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-29T22:46:44+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c105015ebc.jpg?v=1795952731",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0c105016740.jpg?v=1795952731"
+   ],
+   "variants": [
+    {
+     "id": "68656124461344",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c105015ebc.jpg?v=1795952731"
+    },
+    {
+     "id": "68656124494112",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0c105016740.jpg?v=1795952731"
     }
    ]
   },
@@ -1477,6 +1549,78 @@
    ]
   },
   {
+   "id": "15664944513312",
+   "handle": "grevillea-flower-art-print-gravel-gum",
+   "title": "Grevillea Flower Art Print - Gravel & Gum",
+   "caption": "A coral-and-gold grevillea bloom with curling styles against soft native foliage, south-east Melbourne, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-29T21:53:36+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c03be3e1dc.jpg?v=1795949526",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0c03be3e5b1.jpg?v=1795949526"
+   ],
+   "variants": [
+    {
+     "id": "68654894383392",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c03be3e1dc.jpg?v=1795949526"
+    },
+    {
+     "id": "68654894416160",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0c03be3e5b1.jpg?v=1795949526"
+    }
+   ]
+  },
+  {
+   "id": "15664958144800",
+   "handle": "grevillea-flower-canvas-print-gravel-gum",
+   "title": "Grevillea Flower Canvas Print - Gravel & Gum",
+   "caption": "A coral-and-gold grevillea bloom with curling styles against soft native foliage, south-east Melbourne, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-29T21:58:19+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c04fb0b0ba.jpg?v=1795949833",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0c04fb0c1e1.jpg?v=1795949833"
+   ],
+   "variants": [
+    {
+     "id": "68655035679008",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c04fb0b0ba.jpg?v=1795949833"
+    },
+    {
+     "id": "68655035711776",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0c04fb0c1e1.jpg?v=1795949833"
+    }
+   ]
+  },
+  {
    "id": "15627823218976",
    "handle": "guardian-lion-canvas-print-gravel-gum",
    "title": "Guardian Lion Canvas Print - Gravel & Gum",
@@ -2215,6 +2359,94 @@
      "price": 129.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-20x30-front-6aec5e4d19df8.jpg?v=1793875547"
+    }
+   ]
+  },
+  {
+   "id": "15665001496864",
+   "handle": "palm-sunset-california-art-print-gravel-gum",
+   "title": "Palm Sunset California Art Print - Gravel & Gum",
+   "caption": "Tall palms silhouetted against a glowing golden sky at sunset, California, USA, photographed by Gravel & Gum.",
+   "published": "2026-11-29T22:19:15+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c09dbc4ce0.jpg?v=1795951077"
+   ],
+   "variants": [
+    {
+     "id": "68655668789536",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c09dbc4ce0.jpg?v=1795951077"
+    }
+   ]
+  },
+  {
+   "id": "15665007558944",
+   "handle": "palm-sunset-california-canvas-print-gravel-gum",
+   "title": "Palm Sunset California Canvas Print - Gravel & Gum",
+   "caption": "Tall palms silhouetted against a glowing golden sky at sunset, California, USA, photographed by Gravel & Gum.",
+   "published": "2026-11-29T22:23:26+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c0ade5091f.jpg?v=1795951368"
+   ],
+   "variants": [
+    {
+     "id": "68655800221984",
+     "options": [
+      "Default Title"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c0ade5091f.jpg?v=1795951368"
+    }
+   ]
+  },
+  {
+   "id": "15665013326112",
+   "handle": "palm-sunset-panorama-canvas-print-gravel-gum",
+   "title": "Palm Sunset Panorama Canvas Print - Gravel & Gum",
+   "caption": "A long line of tall palms silhouetted against a soft golden sunset, distant hills on the horizon, California, USA.",
+   "published": "2026-11-29T22:28:59+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x36-front-6b0c0c216e6ac.jpg?v=1795951659",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x48-front-6b0c0c216ea40.jpg?v=1795951659"
+   ],
+   "variants": [
+    {
+     "id": "68655925756192",
+     "options": [
+      "12″×36″"
+     ],
+     "price": 169.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x36-front-6b0c0c216e6ac.jpg?v=1795951659"
+    },
+    {
+     "id": "68655925788960",
+     "options": [
+      "16″×48″"
+     ],
+     "price": 199.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x48-front-6b0c0c216ea40.jpg?v=1795951659"
     }
    ]
   },
@@ -3409,6 +3641,68 @@
    ]
   },
   {
+   "id": "15665024008480",
+   "handle": "red-maples-reflection-art-print-gravel-gum",
+   "title": "Red Maples Reflection Art Print - Gravel & Gum",
+   "caption": "Crimson autumn maples and green tree ferns mirrored in a still lake beyond a fringe of reeds, Dandenong Ranges, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-29T22:38:41+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c0e6dda585.jpg?v=1795952250"
+   ],
+   "variants": [
+    {
+     "id": "68656123183392",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c0e6dda585.jpg?v=1795952250"
+    }
+   ]
+  },
+  {
+   "id": "15665023385888",
+   "handle": "red-maples-reflection-canvas-print-gravel-gum",
+   "title": "Red Maples Reflection Canvas Print - Gravel & Gum",
+   "caption": "Crimson autumn maples and green tree ferns mirrored in a still lake beyond a fringe of reeds, Dandenong Ranges, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-29T22:34:48+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c0d7d93668.jpg?v=1795952011",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0c0d7d93998.jpg?v=1795952011"
+   ],
+   "variants": [
+    {
+     "id": "68656112533792",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c0d7d93668.jpg?v=1795952011"
+    },
+    {
+     "id": "68656112566560",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0c0d7d93998.jpg?v=1795952011"
+    }
+   ]
+  },
+  {
    "id": "15633006395680",
    "handle": "sandblow-driftwood-art-print-gravel-gum",
    "title": "Sandblow Driftwood Art Print - Gravel & Gum",
@@ -4261,6 +4555,58 @@
      "price": 79.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6af80b5eb8c11.jpg?v=1794640746"
+    }
+   ]
+  },
+  {
+   "id": "15664970334496",
+   "handle": "yacht-between-palms-art-print-gravel-gum",
+   "title": "Yacht Between Palms Art Print - Gravel & Gum",
+   "caption": "A white-sailed yacht gliding past, framed by a tall palm and a leafy shade tree on the foreshore, Port Douglas, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-11-29T22:02:47+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c060a574ea.jpg?v=1795950104"
+   ],
+   "variants": [
+    {
+     "id": "68655180906784",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0c060a574ea.jpg?v=1795950104"
+    }
+   ]
+  },
+  {
+   "id": "15664980853024",
+   "handle": "yacht-between-palms-canvas-print-gravel-gum",
+   "title": "Yacht Between Palms Canvas Print - Gravel & Gum",
+   "caption": "A white-sailed yacht gliding past, framed by a tall palm and a leafy shade tree on the foreshore, Port Douglas, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-11-29T22:06:39+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c06efb932c.jpg?v=1795950338"
+   ],
+   "variants": [
+    {
+     "id": "68655303033120",
+     "options": [
+      "Default Title"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0c06efb932c.jpg?v=1795950338"
     }
    ]
   },
