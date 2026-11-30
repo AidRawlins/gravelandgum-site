@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:00:00Z",
+ "generated": "2026-11-30T11:51:54Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -1487,6 +1487,78 @@
    ]
   },
   {
+   "id": "15668199194912",
+   "handle": "driftwood-teepee-sunset-art-print-gravel-gum",
+   "title": "Driftwood Teepee Sunset Art Print - Gravel & Gum",
+   "caption": "A driftwood teepee standing on the sand as the sun sinks into a soft peach and blue evening sky, Inverloch, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:01:16+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d56e817911.jpg?v=1796036339",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d56e818dba.jpg?v=1796036339"
+   ],
+   "variants": [
+    {
+     "id": "68685376553248",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d56e817911.jpg?v=1796036339"
+    },
+    {
+     "id": "68685376586016",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d56e818dba.jpg?v=1796036339"
+    }
+   ]
+  },
+  {
+   "id": "15668205027616",
+   "handle": "driftwood-teepee-sunset-canvas-print-gravel-gum",
+   "title": "Driftwood Teepee Sunset Canvas Print - Gravel & Gum",
+   "caption": "A driftwood teepee standing on the sand as the sun sinks into a soft peach and blue evening sky, Inverloch, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:01:46+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d575ba3ed1.jpg?v=1796036453",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0d575ba4c0b.jpg?v=1796036454"
+   ],
+   "variants": [
+    {
+     "id": "68685393232160",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d575ba3ed1.jpg?v=1796036453"
+    },
+    {
+     "id": "68685393264928",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0d575ba4c0b.jpg?v=1796036454"
+    }
+   ]
+  },
+  {
    "id": "15617256194336",
    "handle": "fishing-boats-at-night-fremantle-canvas-print-gravel-gum",
    "title": "Fishing Boats at Night, Fremantle Canvas Print - Gravel & Gum",
@@ -2073,6 +2145,114 @@
    ]
   },
   {
+   "id": "15668292452640",
+   "handle": "oak-tree-sheep-shade-art-print-gravel-gum",
+   "title": "Oak Tree Sheep Shade Art Print - Gravel & Gum",
+   "caption": "A broad summer oak under a bright blue sky, with a flock of sheep resting in its cool shade, Cotswolds, England, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:26:39+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5d2690636.jpg?v=1796037939",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5d2691385.jpg?v=1796037940"
+   ],
+   "variants": [
+    {
+     "id": "68685688766752",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5d2690636.jpg?v=1796037939"
+    },
+    {
+     "id": "68685688799520",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5d2691385.jpg?v=1796037940"
+    }
+   ]
+  },
+  {
+   "id": "15668271907104",
+   "handle": "old-jetty-driftwood-art-print-gravel-gum",
+   "title": "Old Jetty Driftwood Art Print - Gravel & Gum",
+   "caption": "Weathered old jetty pylons and a tangle of bleached driftwood at the water's edge of a calm turquoise bay, Bellarine Peninsula, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:18:31+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5b45df82f.jpg?v=1796037457",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5b45dfe14.jpg?v=1796037457"
+   ],
+   "variants": [
+    {
+     "id": "68685653377312",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5b45df82f.jpg?v=1796037457"
+    },
+    {
+     "id": "68685653410080",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5b45dfe14.jpg?v=1796037457"
+    }
+   ]
+  },
+  {
+   "id": "15668256506144",
+   "handle": "old-jetty-driftwood-canvas-print-gravel-gum",
+   "title": "Old Jetty Driftwood Canvas Print - Gravel & Gum",
+   "caption": "Weathered old jetty pylons and a tangle of bleached driftwood at the water's edge of a calm turquoise bay, Bellarine Peninsula, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:14:14+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d5a485d08e.jpg?v=1796037203",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0d5a485d434.jpg?v=1796037203"
+   ],
+   "variants": [
+    {
+     "id": "68685612089632",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d5a485d08e.jpg?v=1796037203"
+    },
+    {
+     "id": "68685612122400",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0d5a485d434.jpg?v=1796037203"
+    }
+   ]
+  },
+  {
    "id": "15568844095776",
    "handle": "old-wharf-shed-at-dusk-canvas-print-gravel-gum",
    "title": "Old Wharf Shed at Dusk Canvas Print - Gravel & Gum",
@@ -2415,6 +2595,58 @@
    ]
   },
   {
+   "id": "15668215316768",
+   "handle": "palm-sunset-los-angeles-art-print-gravel-gum",
+   "title": "Palm Sunset Los Angeles Art Print - Gravel & Gum",
+   "caption": "Tall palms silhouetted against a violet and gold sky after sunset, California, USA, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:06:00+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d581231558.jpg?v=1796036634"
+   ],
+   "variants": [
+    {
+     "id": "68685425279264",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d581231558.jpg?v=1796036634"
+    }
+   ]
+  },
+  {
+   "id": "15668222722336",
+   "handle": "palm-sunset-los-angeles-canvas-print-gravel-gum",
+   "title": "Palm Sunset Los Angeles Canvas Print - Gravel & Gum",
+   "caption": "Tall palms silhouetted against a violet and gold sky after sunset, California, USA, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:06:22+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d5881cf503.jpg?v=1796036748"
+   ],
+   "variants": [
+    {
+     "id": "68685452771616",
+     "options": [
+      "Default Title"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d5881cf503.jpg?v=1796036748"
+    }
+   ]
+  },
+  {
    "id": "15665013326112",
    "handle": "palm-sunset-panorama-canvas-print-gravel-gum",
    "title": "Palm Sunset Panorama Canvas Print - Gravel & Gum",
@@ -2447,6 +2679,42 @@
      "price": 199.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x48-front-6b0c0c216ea40.jpg?v=1795951659"
+    }
+   ]
+  },
+  {
+   "id": "15668296843552",
+   "handle": "peach-water-lilies-art-print-gravel-gum",
+   "title": "Peach Water Lilies Art Print - Gravel & Gum",
+   "caption": "Three peach and gold water lilies floating among round green lily pads on a still garden pond, Dandenong Ranges, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:28:54+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5dad3f0ca.jpg?v=1796038074",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5dad3f499.jpg?v=1796038074"
+   ],
+   "variants": [
+    {
+     "id": "68685696827680",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5dad3f0ca.jpg?v=1796038074"
+    },
+    {
+     "id": "68685696860448",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5dad3f499.jpg?v=1796038074"
     }
    ]
   },
@@ -3703,6 +3971,130 @@
    ]
   },
   {
+   "id": "15668173013280",
+   "handle": "redwood-forest-art-print-gravel-gum",
+   "title": "Redwood Forest Art Print - Gravel & Gum",
+   "caption": "Towering redwood trees rising straight from a carpet of russet needles in a quiet forest, Yarra Ranges, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T21:55:52+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d55535386e.jpg?v=1796035947",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d555353e11.jpg?v=1796035947"
+   ],
+   "variants": [
+    {
+     "id": "68685284802848",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d55535386e.jpg?v=1796035947"
+    },
+    {
+     "id": "68685284835616",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d555353e11.jpg?v=1796035947"
+    }
+   ]
+  },
+  {
+   "id": "15668184023328",
+   "handle": "redwood-forest-canvas-print-gravel-gum",
+   "title": "Redwood Forest Canvas Print - Gravel & Gum",
+   "caption": "Towering redwood trees rising straight from a carpet of russet needles in a quiet forest, Yarra Ranges, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T21:56:31+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d56014f763.jpg?v=1796036113",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0d56014fc36.jpg?v=1796036113"
+   ],
+   "variants": [
+    {
+     "id": "68685339754784",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d56014f763.jpg?v=1796036113"
+    },
+    {
+     "id": "68685339787552",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0d56014fc36.jpg?v=1796036113"
+    }
+   ]
+  },
+  {
+   "id": "15668235796768",
+   "handle": "river-sunset-gums-art-print-gravel-gum",
+   "title": "River Sunset Gums Art Print - Gravel & Gum",
+   "caption": "Gum trees silhouetted against a blazing orange sunset that turns a flowing river to gold, Goulburn Valley, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:10:09+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d593aa2195.jpg?v=1796036936"
+   ],
+   "variants": [
+    {
+     "id": "68685489373472",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d593aa2195.jpg?v=1796036936"
+    }
+   ]
+  },
+  {
+   "id": "15668247036192",
+   "handle": "river-sunset-gums-canvas-print-gravel-gum",
+   "title": "River Sunset Gums Canvas Print - Gravel & Gum",
+   "caption": "Gum trees silhouetted against a blazing orange sunset that turns a flowing river to gold, Goulburn Valley, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:12:09+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d59c6f0c66.jpg?v=1796037079"
+   ],
+   "variants": [
+    {
+     "id": "68685572145440",
+     "options": [
+      "Default Title"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d59c6f0c66.jpg?v=1796037079"
+    }
+   ]
+  },
+  {
    "id": "15633006395680",
    "handle": "sandblow-driftwood-art-print-gravel-gum",
    "title": "Sandblow Driftwood Art Print - Gravel & Gum",
@@ -4261,6 +4653,58 @@
    ]
   },
   {
+   "id": "15668263551264",
+   "handle": "tree-fern-fronds-art-print-gravel-gum",
+   "title": "Tree Fern Fronds Art Print - Gravel & Gum",
+   "caption": "Lush overlapping tree fern fronds filling the frame in a cool, damp rainforest gully, Otways, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:16:19+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5ac07b2f9.jpg?v=1796037328"
+   ],
+   "variants": [
+    {
+     "id": "68685622313248",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5ac07b2f9.jpg?v=1796037328"
+    }
+   ]
+  },
+  {
+   "id": "15668281704736",
+   "handle": "tree-fern-fronds-canvas-print-gravel-gum",
+   "title": "Tree Fern Fronds Canvas Print - Gravel & Gum",
+   "caption": "Lush overlapping tree fern fronds filling the frame in a cool, damp rainforest gully, Otways, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:20:50+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d5bc21b0a6.jpg?v=1796037609"
+   ],
+   "variants": [
+    {
+     "id": "68685675823392",
+     "options": [
+      "Default Title"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0d5bc21b0a6.jpg?v=1796037609"
+    }
+   ]
+  },
+  {
    "id": "15613603447072",
    "handle": "tropical-palms-canvas-print-gravel-gum",
    "title": "Tropical Palms Canvas Print - Gravel & Gum",
@@ -4339,6 +4783,42 @@
      "price": 159.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-24x36-front-6b02602c88e5c.jpg?v=1795317813"
+    }
+   ]
+  },
+  {
+   "id": "15668288127264",
+   "handle": "white-lotus-flower-art-print-gravel-gum",
+   "title": "White Lotus Flower Art Print - Gravel & Gum",
+   "caption": "A creamy white lotus flower with a golden heart opening among broad green leaves, Mauritius, photographed by Gravel & Gum.",
+   "published": "2026-11-30T22:24:17+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5ca74d609.jpg?v=1796037809",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5ca74e2a3.jpg?v=1796037809"
+   ],
+   "variants": [
+    {
+     "id": "68685683196192",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0d5ca74d609.jpg?v=1796037809"
+    },
+    {
+     "id": "68685683228960",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5ca74e2a3.jpg?v=1796037809"
     }
    ]
   },
