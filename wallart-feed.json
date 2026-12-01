@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:51:54Z",
+ "generated": "2026-12-01T22:50:53Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -1152,6 +1152,58 @@
    ]
   },
   {
+   "id": "15673496699168",
+   "handle": "cassowary-portrait-art-print-gravel-gum",
+   "title": "Cassowary Portrait Art Print - Gravel & Gum",
+   "caption": "A southern cassowary with a brilliant blue neck, red wattles and a tall casque, framed by lush tropical leaves, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-01T22:15:34+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0eabf9bb407.jpg?v=1796123685"
+   ],
+   "variants": [
+    {
+     "id": "68726988013856",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0eabf9bb407.jpg?v=1796123685"
+    }
+   ]
+  },
+  {
+   "id": "15673506595104",
+   "handle": "cassowary-portrait-canvas-print-gravel-gum",
+   "title": "Cassowary Portrait Canvas Print - Gravel & Gum",
+   "caption": "A southern cassowary with a brilliant blue neck, red wattles and a tall casque, framed by lush tropical leaves, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-01T22:17:21+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0eac92b2819.jpg?v=1796123809"
+   ],
+   "variants": [
+    {
+     "id": "68727052599584",
+     "options": [
+      "Default Title"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0eac92b2819.jpg?v=1796123809"
+    }
+   ]
+  },
+  {
    "id": "15630646903072",
    "handle": "coastal-sandblow-panorama-canvas-print-gravel-gum",
    "title": "Coastal Sandblow Panorama Canvas Print - Gravel & Gum",
@@ -1585,6 +1637,114 @@
    ]
   },
   {
+   "id": "15673411010848",
+   "handle": "fly-agaric-mushroom-art-print-gravel-gum",
+   "title": "Fly Agaric Mushroom Art Print - Gravel & Gum",
+   "caption": "A bright red fly agaric mushroom flecked with white, rising from the autumn leaf litter of the forest floor, Dandenong Ranges, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-12-01T21:59:37+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ea8438f1f4.jpg?v=1796122708",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ea8438ffc6.jpg?v=1796122708"
+   ],
+   "variants": [
+    {
+     "id": "68726634545440",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ea8438f1f4.jpg?v=1796122708"
+    },
+    {
+     "id": "68726634578208",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ea8438ffc6.jpg?v=1796122708"
+    }
+   ]
+  },
+  {
+   "id": "15673425592608",
+   "handle": "foxglove-close-art-print-gravel-gum",
+   "title": "Foxglove Close Art Print - Gravel & Gum",
+   "caption": "A tall spire of magenta foxglove bells leaning across a sunlit woodland meadow, Forest of Dean, England, photographed by Gravel & Gum.",
+   "published": "2026-12-01T22:03:09+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ea8d83f7a4.jpg?v=1796122867",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ea8d8406eb.jpg?v=1796122867"
+   ],
+   "variants": [
+    {
+     "id": "68726681698592",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ea8d83f7a4.jpg?v=1796122867"
+    },
+    {
+     "id": "68726681731360",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ea8d8406eb.jpg?v=1796122867"
+    }
+   ]
+  },
+  {
+   "id": "15673466487072",
+   "handle": "foxglove-close-canvas-print-gravel-gum",
+   "title": "Foxglove Close Canvas Print - Gravel & Gum",
+   "caption": "A tall spire of magenta foxglove bells leaning across a sunlit woodland meadow, Forest of Dean, England, photographed by Gravel & Gum.",
+   "published": "2026-12-01T22:10:15+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0eaac47260f.jpg?v=1796123354",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0eaac473466.jpg?v=1796123354"
+   ],
+   "variants": [
+    {
+     "id": "68726826696992",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0eaac47260f.jpg?v=1796123354"
+    },
+    {
+     "id": "68726826729760",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0eaac473466.jpg?v=1796123354"
+    }
+   ]
+  },
+  {
    "id": "15627789238560",
    "handle": "golden-hour-buttes-canvas-print-gravel-gum",
    "title": "Golden Hour Buttes Canvas Print - Gravel & Gum",
@@ -1797,6 +1957,78 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6aff701f9da57.jpg?v=1795125293"
+    }
+   ]
+  },
+  {
+   "id": "15673439551776",
+   "handle": "kangaroo-relaxing-art-print-gravel-gum",
+   "title": "Kangaroo Relaxing Art Print - Gravel & Gum",
+   "caption": "A grey kangaroo lounging at ease on a sunlit patch of green grass, Sapphire Coast, NSW, photographed by Gravel & Gum.",
+   "published": "2026-12-01T22:05:03+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ea97f48910.jpg?v=1796123029",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ea97f48c96.jpg?v=1796123029"
+   ],
+   "variants": [
+    {
+     "id": "68726728360224",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ea97f48910.jpg?v=1796123029"
+    },
+    {
+     "id": "68726728392992",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ea97f48c96.jpg?v=1796123029"
+    }
+   ]
+  },
+  {
+   "id": "15673452790048",
+   "handle": "kangaroo-relaxing-canvas-print-gravel-gum",
+   "title": "Kangaroo Relaxing Canvas Print - Gravel & Gum",
+   "caption": "A grey kangaroo lounging at ease on a sunlit patch of green grass, Sapphire Coast, NSW, photographed by Gravel & Gum.",
+   "published": "2026-12-01T22:07:33+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0eaa2cef64f.jpg?v=1796123195",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0eaa2cf0b26.jpg?v=1796123195"
+   ],
+   "variants": [
+    {
+     "id": "68726775841056",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0eaa2cef64f.jpg?v=1796123195"
+    },
+    {
+     "id": "68726775873824",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0eaa2cf0b26.jpg?v=1796123195"
     }
    ]
   },
@@ -2177,6 +2409,42 @@
      "price": 54.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5d2691385.jpg?v=1796037940"
+    }
+   ]
+  },
+  {
+   "id": "15673397903648",
+   "handle": "oak-tree-sheep-shade-canvas-print-gravel-gum",
+   "title": "Oak Tree Sheep Shade Canvas Print - Gravel & Gum",
+   "caption": "A broad summer oak under a bright blue sky, with a flock of sheep resting in its cool shade, Cotswolds, England, photographed by Gravel & Gum.",
+   "published": "2026-12-01T21:56:46+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ea76805f61.jpg?v=1796122493",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0ea768065b9.jpg?v=1796122494"
+   ],
+   "variants": [
+    {
+     "id": "68726603645216",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ea76805f61.jpg?v=1796122493"
+    },
+    {
+     "id": "68726603677984",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0ea768065b9.jpg?v=1796122494"
     }
    ]
   },
@@ -2715,6 +2983,42 @@
      "price": 54.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5dad3f499.jpg?v=1796038074"
+    }
+   ]
+  },
+  {
+   "id": "15673478971680",
+   "handle": "peach-water-lilies-canvas-print-gravel-gum",
+   "title": "Peach Water Lilies Canvas Print - Gravel & Gum",
+   "caption": "Three peach and gold water lilies floating among round green lily pads on a still garden pond, Dandenong Ranges, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-12-01T22:12:53+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0eab578875e.jpg?v=1796123509",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0eab5789ba6.jpg?v=1796123509"
+   ],
+   "variants": [
+    {
+     "id": "68726886564128",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0eab578875e.jpg?v=1796123509"
+    },
+    {
+     "id": "68726886596896",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0eab5789ba6.jpg?v=1796123509"
     }
    ]
   },
@@ -4819,6 +5123,42 @@
      "price": 54.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0d5ca74e2a3.jpg?v=1796037809"
+    }
+   ]
+  },
+  {
+   "id": "15673383125280",
+   "handle": "white-lotus-flower-canvas-print-gravel-gum",
+   "title": "White Lotus Flower Canvas Print - Gravel & Gum",
+   "caption": "A creamy white lotus flower with a golden heart opening among broad green leaves, Mauritius, photographed by Gravel & Gum.",
+   "published": "2026-12-01T21:52:02+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ea69380d44.jpg?v=1796122269",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0ea6938118c.jpg?v=1796122269"
+   ],
+   "variants": [
+    {
+     "id": "68726579822880",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ea69380d44.jpg?v=1796122269"
+    },
+    {
+     "id": "68726579855648",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0ea6938118c.jpg?v=1796122269"
     }
    ]
   },
