@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:50:53Z",
+ "generated": "2026-12-02T21:43:55Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -2223,6 +2223,58 @@
    ]
   },
   {
+   "id": "15676365570336",
+   "handle": "long-beach-lookout-palms-art-print-gravel-gum",
+   "title": "Long Beach Lookout Palms Art Print - Gravel & Gum",
+   "caption": "A lookout view through overhanging branches to a grove of coconut palms, a long curve of beach and turquoise sea below misty blue ranges, Port Douglas, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:15:56+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ffbd9cea92.jpg?v=1796209644"
+   ],
+   "variants": [
+    {
+     "id": "68739960832288",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ffbd9cea92.jpg?v=1796209644"
+    }
+   ]
+  },
+  {
+   "id": "15676370092320",
+   "handle": "long-beach-lookout-palms-canvas-print-gravel-gum",
+   "title": "Long Beach Lookout Palms Canvas Print - Gravel & Gum",
+   "caption": "A lookout view through overhanging branches to a grove of coconut palms, a long curve of beach and turquoise sea below misty blue ranges, Port Douglas, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:15:57+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ffc8721d9a.jpg?v=1796209833"
+   ],
+   "variants": [
+    {
+     "id": "68739976593696",
+     "options": [
+      "Default Title"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ffc8721d9a.jpg?v=1796209833"
+    }
+   ]
+  },
+  {
    "id": "15626998415648",
    "handle": "los-angeles-sunset-panorama-canvas-print-gravel-gum",
    "title": "Los Angeles Sunset Panorama Canvas Print - Gravel & Gum",
@@ -2663,6 +2715,78 @@
    ]
   },
   {
+   "id": "15676357083424",
+   "handle": "palm-cove-beach-trees-art-print-gravel-gum",
+   "title": "Palm Cove Beach Trees Art Print - Gravel & Gum",
+   "caption": "Leaning coconut palms and feathery she-oaks shading a quiet golden beach, with islands on the horizon of a calm tropical sea, Palm Cove, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:04:25+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ffa5e2b339.jpg?v=1796209265",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ffa5e2b8d0.jpg?v=1796209265"
+   ],
+   "variants": [
+    {
+     "id": "68739947200800",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ffa5e2b339.jpg?v=1796209265"
+    },
+    {
+     "id": "68739947233568",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ffa5e2b8d0.jpg?v=1796209265"
+    }
+   ]
+  },
+  {
+   "id": "15676361507104",
+   "handle": "palm-cove-beach-trees-canvas-print-gravel-gum",
+   "title": "Palm Cove Beach Trees Canvas Print - Gravel & Gum",
+   "caption": "Leaning coconut palms and feathery she-oaks shading a quiet golden beach, with islands on the horizon of a calm tropical sea, Palm Cove, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:04:26+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ffb005dee0.jpg?v=1796209429",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0ffb005ebd2.jpg?v=1796209429"
+   ],
+   "variants": [
+    {
+     "id": "68739952902432",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ffb005dee0.jpg?v=1796209429"
+    },
+    {
+     "id": "68739952935200",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0ffb005ebd2.jpg?v=1796209429"
+    }
+   ]
+  },
+  {
    "id": "15660827377952",
    "handle": "palm-grove-sea-view-canvas-print-gravel-gum",
    "title": "Palm Grove Sea View Canvas Print - Gravel & Gum",
@@ -3045,6 +3169,58 @@
      "price": 79.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0a12e666fd2.jpg?v=1795822323"
+    }
+   ]
+  },
+  {
+   "id": "15676344860960",
+   "handle": "pink-dusk-inlet-art-print-gravel-gum",
+   "title": "Pink Dusk Inlet Art Print - Gravel & Gum",
+   "caption": "Soft pink dusk clouds mirrored in the glassy water of a quiet coastal inlet framed by green coastal scrub, Gippsland, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-12-02T21:57:46+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ff87dc4ab1.jpg?v=1796208778"
+   ],
+   "variants": [
+    {
+     "id": "68739931930912",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ff87dc4ab1.jpg?v=1796208778"
+    }
+   ]
+  },
+  {
+   "id": "15676349448480",
+   "handle": "pink-dusk-inlet-canvas-print-gravel-gum",
+   "title": "Pink Dusk Inlet Canvas Print - Gravel & Gum",
+   "caption": "Soft pink dusk clouds mirrored in the glassy water of a quiet coastal inlet framed by green coastal scrub, Gippsland, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-12-02T21:57:47+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ff957f09b9.jpg?v=1796208997"
+   ],
+   "variants": [
+    {
+     "id": "68739938222368",
+     "options": [
+      "Default Title"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ff957f09b9.jpg?v=1796208997"
     }
    ]
   },
@@ -4151,6 +4327,78 @@
    ]
   },
   {
+   "id": "15676381856032",
+   "handle": "rainforest-buttress-roots-art-print-gravel-gum",
+   "title": "Rainforest Buttress Roots Art Print - Gravel & Gum",
+   "caption": "Massive buttress roots of an ancient rainforest fig snaking across the leaf-strewn forest floor beneath palms and tree ferns, Gold Coast hinterland, Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:21:34+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ffea70afed.jpg?v=1796210358",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ffea70bcc4.jpg?v=1796210358"
+   ],
+   "variants": [
+    {
+     "id": "68739995926816",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ffea70afed.jpg?v=1796210358"
+    },
+    {
+     "id": "68739995959584",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ffea70bcc4.jpg?v=1796210358"
+    }
+   ]
+  },
+  {
+   "id": "15676384543008",
+   "handle": "rainforest-buttress-roots-canvas-print-gravel-gum",
+   "title": "Rainforest Buttress Roots Canvas Print - Gravel & Gum",
+   "caption": "Massive buttress roots of an ancient rainforest fig snaking across the leaf-strewn forest floor beneath palms and tree ferns, Gold Coast hinterland, Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:22:48+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0fff358062c.jpg?v=1796210502",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0fff3580bf0.jpg?v=1796210502"
+   ],
+   "variants": [
+    {
+     "id": "68739998777632",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0fff358062c.jpg?v=1796210502"
+    },
+    {
+     "id": "68739998810400",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0fff3580bf0.jpg?v=1796210502"
+    }
+   ]
+  },
+  {
    "id": "15618462187808",
    "handle": "red-anthurium-canvas-print-gravel-gum",
    "title": "Red Anthurium Canvas Print - Gravel & Gum",
@@ -4957,6 +5205,78 @@
    ]
   },
   {
+   "id": "15676387524896",
+   "handle": "toadstools-low-angle-art-print-gravel-gum",
+   "title": "Toadstools Low Angle Art Print - Gravel & Gum",
+   "caption": "A cluster of bright red, white-spotted toadstools seen from ground level among green grass and fallen autumn leaves, south-east Melbourne, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:26:40+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0fffd878f1e.jpg?v=1796210662",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0fffd8792b9.jpg?v=1796210662"
+   ],
+   "variants": [
+    {
+     "id": "68740003266848",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0fffd878f1e.jpg?v=1796210662"
+    },
+    {
+     "id": "68740003299616",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0fffd8792b9.jpg?v=1796210662"
+    }
+   ]
+  },
+  {
+   "id": "15676390474016",
+   "handle": "toadstools-low-angle-canvas-print-gravel-gum",
+   "title": "Toadstools Low Angle Canvas Print - Gravel & Gum",
+   "caption": "A cluster of bright red, white-spotted toadstools seen from ground level among green grass and fallen autumn leaves, south-east Melbourne, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:28:05+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b10006dbe8c1.jpg?v=1796210817",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b10006dbef74.jpg?v=1796210817"
+   ],
+   "variants": [
+    {
+     "id": "68740008214816",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b10006dbe8c1.jpg?v=1796210817"
+    },
+    {
+     "id": "68740008247584",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b10006dbef74.jpg?v=1796210817"
+    }
+   ]
+  },
+  {
    "id": "15668263551264",
    "handle": "tree-fern-fronds-art-print-gravel-gum",
    "title": "Tree Fern Fronds Art Print - Gravel & Gum",
@@ -5087,6 +5407,78 @@
      "price": 159.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-24x36-front-6b02602c88e5c.jpg?v=1795317813"
+    }
+   ]
+  },
+  {
+   "id": "15676374450464",
+   "handle": "water-dragon-rainforest-art-print-gravel-gum",
+   "title": "Water Dragon Rainforest Art Print - Gravel & Gum",
+   "caption": "An eastern water dragon basking on the rainforest floor, head raised and every scale sharp against soft green ferns and palms, Gold Coast hinterland, Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:15:57+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ffd3c6478f.jpg?v=1796209995",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ffd3c6555d.jpg?v=1796209995"
+   ],
+   "variants": [
+    {
+     "id": "68739981574432",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b0ffd3c6478f.jpg?v=1796209995"
+    },
+    {
+     "id": "68739981607200",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b0ffd3c6555d.jpg?v=1796209995"
+    }
+   ]
+  },
+  {
+   "id": "15676377858336",
+   "handle": "water-dragon-rainforest-canvas-print-gravel-gum",
+   "title": "Water Dragon Rainforest Canvas Print - Gravel & Gum",
+   "caption": "An eastern water dragon basking on the rainforest floor, head raised and every scale sharp against soft green ferns and palms, Gold Coast hinterland, Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-02T22:16:24+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ffdd61cb93.jpg?v=1796210150",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0ffdd61dd0d.jpg?v=1796210150"
+   ],
+   "variants": [
+    {
+     "id": "68739989569824",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b0ffdd61cb93.jpg?v=1796210150"
+    },
+    {
+     "id": "68739989602592",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0ffdd61dd0d.jpg?v=1796210150"
     }
    ]
   },
