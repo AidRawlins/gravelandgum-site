@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T21:43:55Z",
+ "generated": "2026-12-03T21:37:12Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -830,6 +830,42 @@
      "price": 79.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b096694698ce.jpg?v=1795778211"
+    }
+   ]
+  },
+  {
+   "id": "15677731012896",
+   "handle": "canvas-18",
+   "title": "Grass Tree Starburst Canvas Print - Gravel & Gum",
+   "caption": "Fine green grass tree leaves bursting outward from the crown like a starburst, Dandenong Ranges, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-12-03T09:58:34+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b10a14164dac.jpg?v=1796251985",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b10a141650d6.jpg?v=1796251985"
+   ],
+   "variants": [
+    {
+     "id": "68745209938208",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b10a14164dac.jpg?v=1796251985"
+    },
+    {
+     "id": "68745209970976",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b10a141650d6.jpg?v=1796251985"
     }
    ]
   },
@@ -4059,6 +4095,42 @@
    ]
   },
   {
+   "id": "15677729374496",
+   "handle": "poster-29",
+   "title": "Grass Tree Starburst Art Print - Gravel & Gum",
+   "caption": "Fine green grass tree leaves bursting outward from the crown like a starburst, Dandenong Ranges, Victoria, photographed by Gravel & Gum.",
+   "published": "2026-12-03T09:58:34+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b10a074d3c69.jpg?v=1796251775",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b10a074d42a5.jpg?v=1796251775"
+   ],
+   "variants": [
+    {
+     "id": "68745200173344",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b10a074d3c69.jpg?v=1796251775"
+    },
+    {
+     "id": "68745200206112",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b10a074d42a5.jpg?v=1796251775"
+    }
+   ]
+  },
+  {
    "id": "15642230063392",
    "handle": "poster-3",
    "title": "Urunga Sunset Reflections Art Print - Gravel & Gum",
@@ -4091,6 +4163,32 @@
      "price": 54.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b058a80c94b1.jpg?v=1795525257"
+    }
+   ]
+  },
+  {
+   "id": "15677733175584",
+   "handle": "poster-30",
+   "title": "Yellow Red Hibiscus Art Print - Gravel & Gum",
+   "caption": "A golden hibiscus flower with a fiery red heart and orange-tipped stamen against deep green leaves, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-03T09:58:58+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b10a25de8e16.jpg?v=1796252264"
+   ],
+   "variants": [
+    {
+     "id": "68745215410464",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b10a25de8e16.jpg?v=1796252264"
     }
    ]
   },
