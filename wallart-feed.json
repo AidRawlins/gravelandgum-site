@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:37:12Z",
+ "generated": "2026-12-04T11:06:35Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -5921,28 +5921,38 @@
    ]
   },
   {
-   "id": "15613586899232",
+   "id": "15683601727776",
    "handle": "yacht-through-the-trees-canvas-print-gravel-gum",
    "title": "Yacht Through the Trees Canvas Print - Gravel & Gum",
    "caption": "A yacht at anchor framed by a tall palm and overhanging trees, photographed in Far North Queensland.",
-   "published": "2026-11-14T18:19:07+11:00",
+   "published": "2026-12-04T09:55:03+11:00",
    "rank": null,
    "opener": false,
    "optionNames": [
-    "Title"
+    "Size"
    ],
    "images": [
-    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6af80adc2ae69.jpg?v=1794640617"
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b11f2b97a0a3.jpg?v=1796338376",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b11f2b97a469.jpg?v=1796338376"
    ],
    "variants": [
     {
-     "id": "68314875396384",
+     "id": "68763731820832",
      "options": [
-      "Default Title"
+      "12″×18″"
      ],
      "price": 79.95,
      "available": true,
-     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6af80adc2ae69.jpg?v=1794640617"
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b11f2b97a0a3.jpg?v=1796338376"
+    },
+    {
+     "id": "68763731853600",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b11f2b97a469.jpg?v=1796338376"
     }
    ]
   },
