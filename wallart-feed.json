@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:06:35Z",
+ "generated": "2026-12-04T20:59:39Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -3617,42 +3617,6 @@
      "price": 54.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b08132923ee2.jpg?v=1795691319"
-    }
-   ]
-  },
-  {
-   "id": "15650784608544",
-   "handle": "poster-16",
-   "title": "Roaming Peacock Portrait Art Print - Gravel & Gum",
-   "caption": "A proud peacock with a sapphire-blue neck and fanned crest pausing beside a white gardenia, photographed by Gravel & Gum.",
-   "published": "2026-11-26T22:14:48+11:00",
-   "rank": null,
-   "opener": false,
-   "optionNames": [
-    "Size"
-   ],
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b08138e65542.jpg?v=1795691419",
-    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b08138e66984.jpg?v=1795691419"
-   ],
-   "variants": [
-    {
-     "id": "68573237608736",
-     "options": [
-      "12″×16″"
-     ],
-     "price": 39.95,
-     "available": true,
-     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b08138e65542.jpg?v=1795691419"
-    },
-    {
-     "id": "68573237641504",
-     "options": [
-      "18″×24″"
-     ],
-     "price": 54.95,
-     "available": true,
-     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b08138e66984.jpg?v=1795691419"
     }
    ]
   },
