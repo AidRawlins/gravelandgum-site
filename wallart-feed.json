@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:59:39Z",
+ "generated": "2026-12-14T14:30:59Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -1885,42 +1885,6 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0c04fb0c1e1.jpg?v=1795949833"
-    }
-   ]
-  },
-  {
-   "id": "15627823218976",
-   "handle": "guardian-lion-canvas-print-gravel-gum",
-   "title": "Guardian Lion Canvas Print - Gravel & Gum",
-   "caption": "A carved stone guardian lion keeps watch beside bright red pillars and green gardens in Sydney, NSW, photographed by Gravel & Gum.",
-   "published": "2026-11-20T10:26:24+11:00",
-   "rank": null,
-   "opener": false,
-   "optionNames": [
-    "Size"
-   ],
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6aff8561e828c.jpg?v=1795130738",
-    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6aff8561e85a0.jpg?v=1795130738"
-   ],
-   "variants": [
-    {
-     "id": "68385044889888",
-     "options": [
-      "12″×18″"
-     ],
-     "price": 79.95,
-     "available": true,
-     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6aff8561e828c.jpg?v=1795130738"
-    },
-    {
-     "id": "68385044922656",
-     "options": [
-      "16″×24″"
-     ],
-     "price": 109.95,
-     "available": true,
-     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6aff8561e85a0.jpg?v=1795130738"
     }
    ]
   },
