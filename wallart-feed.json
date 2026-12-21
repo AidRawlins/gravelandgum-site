@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T14:30:59Z",
+ "generated": "2026-12-21T05:54:09Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -1240,6 +1240,78 @@
    ]
   },
   {
+   "id": "15748090396960",
+   "handle": "castle-ruin-canvas-print-gravel-gum",
+   "title": "Castle Ruin Canvas Print - Gravel & Gum",
+   "caption": "Weathered stone towers of an old castle ruin above a green lawn and a winding path under a bright summer sky, Monmouthshire, Wales, photographed by Gravel & Gum.",
+   "published": "2026-12-21T14:21:25+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b289b00d4688.jpg?v=1797823244",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b289b00d53d3.jpg?v=1797823244",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-20x30-front-6b289b00d5423.jpg?v=1797823244"
+   ],
+   "variants": [
+    {
+     "id": "69079345103136",
+     "options": [
+      "12″×18″"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b289b00d4688.jpg?v=1797823244"
+    },
+    {
+     "id": "69079345135904",
+     "options": [
+      "16″×24″"
+     ],
+     "price": 109.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b289b00d53d3.jpg?v=1797823244"
+    },
+    {
+     "id": "69079345168672",
+     "options": [
+      "20″×30″"
+     ],
+     "price": 129.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-20x30-front-6b289b00d5423.jpg?v=1797823244"
+    }
+   ]
+  },
+  {
+   "id": "15748071096608",
+   "handle": "castle-ruin-panorama-canvas-print-gravel-gum",
+   "title": "Castle Ruin Panorama Canvas Print - Gravel & Gum",
+   "caption": "Weathered stone towers of an old castle ruin rising above a green lawn under a wide summer sky, Monmouthshire, Wales.",
+   "published": "2026-12-21T14:16:27+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x36-front-6b28999471b83.jpg?v=1797822880"
+   ],
+   "variants": [
+    {
+     "id": "69079237558560",
+     "options": [
+      "Default Title"
+     ],
+     "price": 169.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x36-front-6b28999471b83.jpg?v=1797822880"
+    }
+   ]
+  },
+  {
    "id": "15630646903072",
    "handle": "coastal-sandblow-panorama-canvas-print-gravel-gum",
    "title": "Coastal Sandblow Panorama Canvas Print - Gravel & Gum",
@@ -1571,6 +1643,42 @@
      "price": 129.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-framed-poster-_in_-white-18x24-front-6ae86a18e08c7.jpg?v=1793616415"
+    }
+   ]
+  },
+  {
+   "id": "15748043833632",
+   "handle": "driftwood-in-the-wash-art-print-gravel-gum",
+   "title": "Driftwood in the Wash Art Print - Gravel & Gum",
+   "caption": "A twisted piece of driftwood rests on smooth wet sand as a white wave slides up the beach behind it, photographed by Gravel & Gum.",
+   "published": "2026-12-21T14:11:58+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b28987367ec9.jpg?v=1797822589",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b28987368c3f.jpg?v=1797822589"
+   ],
+   "variants": [
+    {
+     "id": "69079101997344",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b28987367ec9.jpg?v=1797822589"
+    },
+    {
+     "id": "69079102030112",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b28987368c3f.jpg?v=1797822589"
     }
    ]
   },
@@ -2569,6 +2677,32 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0d5a485d434.jpg?v=1796037203"
+    }
+   ]
+  },
+  {
+   "id": "15748028432672",
+   "handle": "old-jetty-piles-art-print-gravel-gum",
+   "title": "Old Jetty Piles Art Print - Gravel & Gum",
+   "caption": "Weathered timber piles from an old jetty stand in the shallows of a turquoise sea, with driftwood washed up on the sand, photographed by Gravel & Gum.",
+   "published": "2026-12-21T14:09:25+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b2897c756125.jpg?v=1797822419"
+   ],
+   "variants": [
+    {
+     "id": "69079028334880",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b2897c756125.jpg?v=1797822419"
     }
    ]
   },
