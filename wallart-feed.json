@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:54:09Z",
+ "generated": "2026-12-22T15:57:52Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -4931,6 +4931,68 @@
      "price": 159.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-24x36-front-6af9553d96e92.jpg?v=1794725185"
+    }
+   ]
+  },
+  {
+   "id": "15753813557536",
+   "handle": "snail-on-wet-leaf-art-print-gravel-gum",
+   "title": "Snail on Wet Leaf Art Print - Gravel & Gum",
+   "caption": "A glossy banded snail stretches across a broad green leaf beaded with fresh rain in Mauritius, photographed by Gravel & Gum.",
+   "published": "2026-12-22T23:02:22+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b2a65d363f26.jpg?v=1797940705",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b2a65d3642f0.jpg?v=1797940705"
+   ],
+   "variants": [
+    {
+     "id": "69098525917472",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b2a65d363f26.jpg?v=1797940705"
+    },
+    {
+     "id": "69098525950240",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b2a65d3642f0.jpg?v=1797940705"
+    }
+   ]
+  },
+  {
+   "id": "15753820143904",
+   "handle": "snail-on-wet-leaf-canvas-print-gravel-gum",
+   "title": "Snail on Wet Leaf Canvas Print - Gravel & Gum",
+   "caption": "A glossy banded snail stretches across a broad green leaf beaded with fresh rain in Mauritius, photographed by Gravel & Gum.",
+   "published": "2026-12-22T23:02:23+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b2a666d87ab7.jpg?v=1797940867"
+   ],
+   "variants": [
+    {
+     "id": "69098557309216",
+     "options": [
+      "Default Title"
+     ],
+     "price": 79.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6b2a666d87ab7.jpg?v=1797940867"
     }
    ]
   },
