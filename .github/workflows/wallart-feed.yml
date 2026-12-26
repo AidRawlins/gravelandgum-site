@@ -22,12 +22,14 @@ jobs:
           python-version: "3.12"
       - name: Build feed
         run: python3 tools/build_wallart_feed.py
+      - name: Build gallery feed (HO-GG-IT-054)
+        run: python3 tools/build_gallery_feed.py
       - name: Commit if changed
         run: |
-          if git diff --quiet -- wallart-feed.json && git ls-files --error-unmatch wallart-feed.json >/dev/null 2>&1; then
+          if git diff --quiet -- wallart-feed.json gallery-feed.json && git ls-files --error-unmatch wallart-feed.json gallery-feed.json >/dev/null 2>&1; then
             echo "No change"; exit 0; fi
           git config user.name "wallart-feed bot"
           git config user.email "actions@users.noreply.github.com"
-          git add wallart-feed.json
+          git add wallart-feed.json gallery-feed.json
           git commit -m "Wall art feed refresh"
           git push

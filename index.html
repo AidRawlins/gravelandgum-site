@@ -197,6 +197,121 @@ footer{padding:36px 0 52px;color:rgba(243,239,230,.55);font-size:14px}
   </div>
 </section>
 
+<section id="gallery-section">
+  <div class="wrap">
+    <h2 id="gallery">All designs</h2>
+    <p class="galintro">Every Gravel &amp; Gum photo, with everything made from it. Search a place, a creature or a feeling.</p>
+    <div class="galbar">
+      <input type="search" id="galq" placeholder="Search: turtle, Byron, sunset, QLD" aria-label="Search designs" autocomplete="off">
+      <select id="galstate" aria-label="Filter by state"><option value="">All places</option><option>NSW</option><option>VIC</option><option>QLD</option><option>WA</option><option>SA</option><option>TAS</option><option>NT</option></select>
+    </div>
+    <div class="galchips" id="galchips" role="group" aria-label="Filter by subject"></div>
+    <p class="galcount" id="galcount" aria-live="polite"></p>
+    <div class="galgrid" id="galgrid"></div>
+    <p class="galmore"><button type="button" id="galmore" hidden>Show more</button></p>
+  </div>
+  <dialog id="galdlg" aria-labelledby="galdlg-t">
+    <button type="button" class="galx" id="galx" aria-label="Close">&times;</button>
+    <img id="galdlg-img" alt="">
+    <h3 id="galdlg-t"></h3>
+    <p class="galplace" id="galdlg-p"></p>
+    <p class="galcap" id="galdlg-c"></p>
+    <ul class="galitems" id="galdlg-l"></ul>
+    <p class="galnote" id="galdlg-w" hidden><a href="#wall-art" id="galdlg-wl">See the wall art sizes and pictures</a></p>
+  </dialog>
+</section>
+
+<style>
+.galintro{color:rgba(243,239,230,.85);margin:0 0 18px}
+.galbar{display:flex;gap:10px;flex-wrap:wrap}
+#galq{flex:1 1 260px;font:inherit;padding:10px 14px;border-radius:8px;border:1px solid rgba(243,239,230,.3);background:var(--gum-deep);color:var(--bone)}
+#galstate{font:inherit;padding:10px;border-radius:8px;border:1px solid rgba(243,239,230,.3);background:var(--gum-deep);color:var(--bone)}
+.galchips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 6px}
+.galchips button{font:inherit;font-size:15px;padding:6px 12px;border-radius:999px;border:1px solid rgba(243,239,230,.35);background:transparent;color:var(--bone);cursor:pointer}
+.galchips button[aria-pressed="true"]{background:var(--dirt);border-color:var(--dirt)}
+.galcount{font-size:15px;color:rgba(243,239,230,.7);margin:6px 0 14px}
+.galgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.galtile{all:unset;cursor:pointer;display:block;background:var(--gum-deep);border-radius:10px;overflow:hidden}
+.galtile:focus-visible{outline:2px solid var(--dirt);outline-offset:2px}
+.galtile img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#2a3f33}
+.galtile .t{padding:8px 10px 10px;font-size:15px;line-height:1.3}
+.galtile .t b{display:block;font-weight:600}
+.galtile .t span{color:rgba(243,239,230,.7);font-size:14px}
+.galmore{text-align:center;margin-top:18px}
+#galmore{font:inherit;padding:10px 20px;border-radius:8px;border:1px solid rgba(243,239,230,.4);background:transparent;color:var(--bone);cursor:pointer}
+#galdlg{max-width:620px;width:calc(100% - 24px);border:0;border-radius:12px;padding:0 0 18px;background:var(--bone);color:var(--bitumen)}
+#galdlg::backdrop{background:rgba(0,0,0,.6)}
+#galdlg img{display:block;width:100%;max-height:60vh;object-fit:contain;background:#ddd}
+#galdlg h3,#galdlg p,#galdlg ul{margin-left:18px;margin-right:18px}
+#galdlg h3{margin-top:14px;font-size:24px}
+.galplace{margin:2px 0 6px;color:#555}
+.galcap{margin:0 0 10px}
+.galitems{list-style:none;padding:0}
+.galitems li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid rgba(31,31,28,.12)}
+.galitems a{color:var(--gum);font-weight:600}
+.galx{position:absolute;right:8px;top:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+</style>
+
+<script>
+(function(){
+  var grid=document.getElementById('galgrid'); if(!grid) return;
+  var q=document.getElementById('galq'), st=document.getElementById('galstate'), chipsEl=document.getElementById('galchips'),
+      count=document.getElementById('galcount'), more=document.getElementById('galmore'), dlg=document.getElementById('galdlg');
+  var all=[], active={}, shown=24;
+  function money(n){return n==null?'':'$'+Number(n).toFixed(2);}
+  function el(tag,cls,txt){var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e;}
+  function hay(d){return (d.name+' '+d.place+' '+d.state+' '+d.caption+' '+d.chips.join(' ')+' '+d.products.map(function(p){return p.type;}).join(' ')).toLowerCase();}
+  function match(d){
+    var words=q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    if(st.value && d.state!==st.value) return false;
+    var keys=Object.keys(active).filter(function(k){return active[k];});
+    if(keys.length && !keys.some(function(k){return d.chips.indexOf(k)>=0;})) return false;
+    return words.every(function(w){return d._h.indexOf(w)>=0;});
+  }
+  function render(){
+    var list=all.filter(match);
+    count.textContent=list.length+(list.length===1?' design':' designs');
+    grid.textContent='';
+    list.slice(0,shown).forEach(function(d){
+      var b=el('button','galtile'); b.type='button'; b.setAttribute('aria-label','Open '+d.name);
+      var im=el('img'); im.loading='lazy'; im.alt=d.name; if(d.image) im.src=d.image+(d.image.indexOf('?')>0?'&':'?')+'width=400';
+      var t=el('div','t'); t.appendChild(el('b',null,d.name)); t.appendChild(el('span',null,(d.place?d.place+' · ':'')+'From '+money(d.from)));
+      b.appendChild(im); b.appendChild(t); b.addEventListener('click',function(){open(d);}); grid.appendChild(b);
+    });
+    more.hidden=list.length<=shown;
+  }
+  function open(d){
+    var im=document.getElementById('galdlg-img'); im.src=d.image?d.image+(d.image.indexOf('?')>0?'&':'?')+'width=1200':''; im.alt=d.name;
+    document.getElementById('galdlg-t').textContent=d.name;
+    document.getElementById('galdlg-p').textContent=d.place;
+    document.getElementById('galdlg-c').textContent=d.caption;
+    var ul=document.getElementById('galdlg-l'); ul.textContent='';
+    var wall=false;
+    d.products.forEach(function(p){
+      var li=el('li'); var a=el('a',null,p.type); a.href=p.url; a.target='_blank'; a.rel='noopener'; a.title=p.title;
+      li.appendChild(a); li.appendChild(el('span',null,'From '+money(p.from))); ul.appendChild(li); if(p.wall) wall=true;
+    });
+    document.getElementById('galdlg-w').hidden=!wall;
+    if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+  }
+  document.getElementById('galx').addEventListener('click',function(){dlg.close();});
+  document.getElementById('galdlg-wl').addEventListener('click',function(){dlg.close();});
+  dlg.addEventListener('click',function(e){if(e.target===dlg) dlg.close();});
+  q.addEventListener('input',function(){shown=24;render();});
+  st.addEventListener('change',function(){shown=24;render();});
+  more.addEventListener('click',function(){shown+=24;render();});
+  fetch('gallery-feed.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(data){
+    all=data.designs||[]; all.forEach(function(d){d._h=hay(d);});
+    (data.chips||[]).forEach(function(c){
+      var b=el('button',null,c.label); b.type='button'; b.setAttribute('aria-pressed','false');
+      b.addEventListener('click',function(){active[c.key]=!active[c.key]; b.setAttribute('aria-pressed',active[c.key]?'true':'false'); shown=24; render();});
+      chipsEl.appendChild(b);
+    });
+    render();
+  }).catch(function(){count.textContent='The gallery could not load just now. Please try again soon.';});
+})();
+</script>
+
 <section id="wall-art-section">
   <div class="wrap">
     <h2 id="wall-art">Wall art</h2>
