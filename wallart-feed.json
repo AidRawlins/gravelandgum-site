@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T01:41:08Z",
+ "generated": "2026-12-28T06:56:37Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -1348,6 +1348,42 @@
    ]
   },
   {
+   "id": "15778181742880",
+   "handle": "coconut-palm-grove-art-print-gravel-gum",
+   "title": "Coconut Palm Grove Art Print - Gravel & Gum",
+   "caption": "A grove of tall coconut palms swaying against a summer sky in Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-28T10:02:40+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3198a5263e1.jpg?v=1798412465",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3198a526796.jpg?v=1798412465"
+   ],
+   "variants": [
+    {
+     "id": "69271707713824",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3198a5263e1.jpg?v=1798412465"
+    },
+    {
+     "id": "69271707746592",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3198a526796.jpg?v=1798412465"
+    }
+   ]
+  },
+  {
    "id": "15568824828192",
    "handle": "coconut-palm-grove-canvas-print-gravel-gum",
    "title": "Coconut Palm Grove Canvas Print - Gravel & Gum",
@@ -2285,6 +2321,42 @@
    ]
   },
   {
+   "id": "15778185281824",
+   "handle": "lone-yacht-beach-art-print-gravel-gum",
+   "title": "Lone Yacht Beach Art Print - Gravel & Gum",
+   "caption": "Calm water, a lone yacht at anchor and a shady branch over the sand: a quiet beach in Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-28T10:08:55+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b319a3f57889.jpg?v=1798412873",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b319a3f586a6.jpg?v=1798412873"
+   ],
+   "variants": [
+    {
+     "id": "69271722492192",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b319a3f57889.jpg?v=1798412873"
+    },
+    {
+     "id": "69271722524960",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b319a3f586a6.jpg?v=1798412873"
+    }
+   ]
+  },
+  {
    "id": "15568829776160",
    "handle": "lone-yacht-beach-canvas-print-gravel-gum",
    "title": "Lone Yacht Beach Canvas Print - Gravel & Gum",
@@ -2759,6 +2831,42 @@
      "price": 159.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-24x36-front-6af9560c723ec.jpg?v=1794725392"
+    }
+   ]
+  },
+  {
+   "id": "15778184036640",
+   "handle": "palm-and-coral-sea-art-print-gravel-gum",
+   "title": "Palm and Coral Sea Art Print - Gravel & Gum",
+   "caption": "A leaning coconut palm over the Coral Sea in tropical north Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-28T10:08:35+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3199b692aa8.jpg?v=1798412738",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3199b69310b.jpg?v=1798412738"
+   ],
+   "variants": [
+    {
+     "id": "69271720853792",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3199b692aa8.jpg?v=1798412738"
+    },
+    {
+     "id": "69271720886560",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3199b69310b.jpg?v=1798412738"
     }
    ]
   },
@@ -5963,6 +6071,32 @@
      "price": 129.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-20x30-front-6af99ddf19d40.jpg?v=1794743784"
+    }
+   ]
+  },
+  {
+   "id": "15778178990368",
+   "handle": "yacht-and-paperbark-art-print-gravel-gum",
+   "title": "Yacht and Paperbark Art Print - Gravel & Gum",
+   "caption": "A white yacht on calm tropical water, framed by a paperbark trunk and drooping leaves, Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-28T10:02:39+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b31980d1b4d6.jpg?v=1798412310"
+   ],
+   "variants": [
+    {
+     "id": "69271681302816",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b31980d1b4d6.jpg?v=1798412310"
     }
    ]
   },
