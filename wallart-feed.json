@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:14:14Z",
+ "generated": "2026-12-29T03:03:24Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -3203,6 +3203,42 @@
    ]
   },
   {
+   "id": "15782950928672",
+   "handle": "palm-silhouette-sunset-art-print-gravel-gum",
+   "title": "Palm Silhouette Sunset Art Print - Gravel & Gum",
+   "caption": "A palm and a gum tree in silhouette against a soft peach sunset, Lake Macquarie, NSW, photographed by Gravel & Gum.",
+   "published": "2026-12-29T10:11:09+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b32eb2b40980.jpg?v=1798499126",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b32eb2b41257.jpg?v=1798499126"
+   ],
+   "variants": [
+    {
+     "id": "69304242372896",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b32eb2b40980.jpg?v=1798499126"
+    },
+    {
+     "id": "69304242405664",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b32eb2b41257.jpg?v=1798499126"
+    }
+   ]
+  },
+  {
    "id": "15568853565728",
    "handle": "palm-silhouette-sunset-canvas-print-gravel-gum",
    "title": "Palm Silhouette Sunset Canvas Print - Gravel & Gum",
@@ -6345,6 +6381,42 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b3048a83a628.jpg?v=1798326460"
+    }
+   ]
+  },
+  {
+   "id": "15782945751328",
+   "handle": "yachts-at-dusk-art-print-gravel-gum",
+   "title": "Yachts at Dusk Art Print - Gravel & Gum",
+   "caption": "Masts at rest on a still evening lake, soft dusk light over Lake Macquarie, NSW, photographed by Gravel & Gum.",
+   "published": "2026-12-29T10:11:08+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b32ea2adad10.jpg?v=1798498867",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b32ea2adb575.jpg?v=1798498868"
+   ],
+   "variants": [
+    {
+     "id": "69304155832608",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b32ea2adad10.jpg?v=1798498867"
+    },
+    {
+     "id": "69304155865376",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b32ea2adb575.jpg?v=1798498868"
     }
    ]
   },
