@@ -1,8 +1,34 @@
 {
- "generated": "2026-12-29T12:47:46Z",
+ "generated": "2026-12-30T02:47:43Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
+  {
+   "id": "15787060265248",
+   "handle": "australian-birdwing-butterfly-art-print-gravel-gum",
+   "title": "Australian Birdwing Butterfly Art Print - Gravel & Gum",
+   "caption": "An Australian birdwing butterfly resting among green leaves on the Mid North Coast, NSW, its red collar and gold spots catching the light, photographed by Gravel & Gum.",
+   "published": "2026-12-30T10:08:07+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b343d044aab2.jpg?v=1798585615"
+   ],
+   "variants": [
+    {
+     "id": "69331540312352",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b343d044aab2.jpg?v=1798585615"
+    }
+   ]
+  },
   {
    "id": "15613505536288",
    "handle": "australian-birdwing-butterfly-canvas-print-gravel-gum",
@@ -26,6 +52,32 @@
      "price": 79.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-12x18-front-6af80502047ae.jpg?v=1794639118"
+    }
+   ]
+  },
+  {
+   "id": "15787071439136",
+   "handle": "australian-swallowtail-butterfly-art-print-gravel-gum",
+   "title": "Australian Swallowtail Butterfly Art Print - Gravel & Gum",
+   "caption": "A brown-and-cream Australian swallowtail butterfly resting with its wings spread wide over green leaves on the Mid North Coast, NSW, photographed by Gravel & Gum.",
+   "published": "2026-12-30T10:11:36+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b343df183620.jpg?v=1798585855"
+   ],
+   "variants": [
+    {
+     "id": "69331573539104",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b343df183620.jpg?v=1798585855"
     }
    ]
   },
@@ -6359,6 +6411,42 @@
    ]
   },
   {
+   "id": "15787055087904",
+   "handle": "white-magnolia-art-print-gravel-gum",
+   "title": "White Magnolia Art Print - Gravel & Gum",
+   "caption": "A pure white magnolia flower opening among glossy green leaves in the Northern Rivers, NSW, photographed by Gravel & Gum.",
+   "published": "2026-12-30T10:07:25+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b343c5cb4e70.jpg?v=1798585446",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b343c5cb5821.jpg?v=1798585446"
+   ],
+   "variants": [
+    {
+     "id": "69331525697824",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b343c5cb4e70.jpg?v=1798585446"
+    },
+    {
+     "id": "69331525730592",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b343c5cb5821.jpg?v=1798585446"
+    }
+   ]
+  },
+  {
    "id": "15613651812640",
    "handle": "white-magnolia-canvas-print-gravel-gum",
    "title": "White Magnolia Canvas Print - Gravel & Gum",
@@ -6499,6 +6587,42 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b013806c5997.jpg?v=1795242002"
+    }
+   ]
+  },
+  {
+   "id": "15787047354656",
+   "handle": "wing-over-the-ocean-art-print-gravel-gum",
+   "title": "Wing over the Ocean Art Print - Gravel & Gum",
+   "caption": "A plane's wing stretches out over deep blue sky with the clouds far below, over Far North Queensland, photographed by Gravel & Gum.",
+   "published": "2026-12-30T10:01:08+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b343b615403f.jpg?v=1798585196",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b343b615485e.jpg?v=1798585196"
+   ],
+   "variants": [
+    {
+     "id": "69331516227872",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b343b615403f.jpg?v=1798585196"
+    },
+    {
+     "id": "69331516260640",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b343b615485e.jpg?v=1798585196"
     }
    ]
   },
