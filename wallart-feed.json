@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:47:43Z",
+ "generated": "2026-12-31T17:58:02Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -1875,6 +1875,32 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0d575ba4c0b.jpg?v=1796036454"
+    }
+   ]
+  },
+  {
+   "id": "15794051514656",
+   "handle": "fishing-boats-at-night-fremantle-art-print-gravel-gum",
+   "title": "Fishing Boats at Night, Fremantle Art Print - Gravel & Gum",
+   "caption": "Fishing boats at rest under the lights, mirrored in the still harbour water at night, Fremantle, Western Australia, photographed by Gravel & Gum.",
+   "published": "2026-12-31T22:18:38+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3639a7ed959.jpg?v=1798715829"
+   ],
+   "variants": [
+    {
+     "id": "69390663942432",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3639a7ed959.jpg?v=1798715829"
     }
    ]
   },
@@ -4983,6 +5009,32 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0fff3580bf0.jpg?v=1796210502"
+    }
+   ]
+  },
+  {
+   "id": "15794048860448",
+   "handle": "red-anthurium-art-print-gravel-gum",
+   "title": "Red Anthurium Art Print - Gravel & Gum",
+   "caption": "A glossy red anthurium flower with its tall pink spike among broad tropical leaves, photographed by Gravel & Gum.",
+   "published": "2026-12-31T22:18:38+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36390403633.jpg?v=1798715663"
+   ],
+   "variants": [
+    {
+     "id": "69390654931232",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36390403633.jpg?v=1798715663"
     }
    ]
   },
