@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:58:02Z",
+ "generated": "2026-12-31T23:43:59Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -176,6 +176,32 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6af81006674c2.jpg?v=1794641941"
+    }
+   ]
+  },
+  {
+   "id": "15796239106336",
+   "handle": "beach-catamarans-art-print-gravel-gum",
+   "title": "Beach Catamarans Art Print - Gravel & Gum",
+   "caption": "Bright catamarans with blue, white and lime sails lined up on the sand beside turquoise water in the Whitsundays, Queensland, photographed by Gravel & Gum.",
+   "published": "2027-01-01T10:00:51+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36de598c1ce.jpg?v=1798757987"
+   ],
+   "variants": [
+    {
+     "id": "69403501723936",
+     "options": [
+      "Default Title"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36de598c1ce.jpg?v=1798757987"
     }
    ]
   },
@@ -2039,6 +2065,42 @@
    ]
   },
   {
+   "id": "15796260569376",
+   "handle": "golden-hour-buttes-art-print-gravel-gum",
+   "title": "Golden Hour Buttes Art Print - Gravel & Gum",
+   "caption": "Red sandstone buttes glowing at golden hour under a sky of soft clouds, across a wide desert valley in the Desert Southwest, USA, photographed by Gravel & Gum.",
+   "published": "2027-01-01T10:11:08+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36e0c5670a8.jpg?v=1798758608",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b36e0c567a17.jpg?v=1798758608"
+   ],
+   "variants": [
+    {
+     "id": "69403590459680",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36e0c5670a8.jpg?v=1798758608"
+    },
+    {
+     "id": "69403590492448",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b36e0c567a17.jpg?v=1798758608"
+    }
+   ]
+  },
+  {
    "id": "15627789238560",
    "handle": "golden-hour-buttes-canvas-print-gravel-gum",
    "title": "Golden Hour Buttes Canvas Print - Gravel & Gum",
@@ -2179,6 +2241,42 @@
      "price": 199.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x48-front-6b0234d2d42c3.jpg?v=1795306723"
+    }
+   ]
+  },
+  {
+   "id": "15796254900512",
+   "handle": "jacaranda-harbour-art-print-gravel-gum",
+   "title": "Jacaranda Harbour Art Print - Gravel & Gum",
+   "caption": "Purple jacarandas in full bloom and a palm in the foreground, looking out over the blue water of Sydney Harbour, NSW, photographed by Gravel & Gum.",
+   "published": "2027-01-01T10:08:18+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36dff45a064.jpg?v=1798758400",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b36dff45acef.jpg?v=1798758400"
+   ],
+   "variants": [
+    {
+     "id": "69403560968480",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36dff45a064.jpg?v=1798758400"
+    },
+    {
+     "id": "69403561001248",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b36dff45acef.jpg?v=1798758400"
     }
    ]
   },
@@ -5663,6 +5761,42 @@
      "price": 129.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-20x30-front-6b012bbc1c5ad.jpg?v=1795238856"
+    }
+   ]
+  },
+  {
+   "id": "15796249067808",
+   "handle": "surf-rescue-board-art-print-gravel-gum",
+   "title": "Surf Rescue Board Art Print - Gravel & Gum",
+   "caption": "A yellow surf rescue board rests on the sand beside the red and yellow patrol flags under a clear blue sky in the Northern Rivers, NSW, photographed by Gravel & Gum.",
+   "published": "2027-01-01T10:06:16+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36df4ebb42a.jpg?v=1798758232",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b36df4ebbe5f.jpg?v=1798758232"
+   ],
+   "variants": [
+    {
+     "id": "69403537408288",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b36df4ebb42a.jpg?v=1798758232"
+    },
+    {
+     "id": "69403537441056",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b36df4ebbe5f.jpg?v=1798758232"
     }
    ]
   },
