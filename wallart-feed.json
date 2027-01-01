@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:43:59Z",
+ "generated": "2027-01-01T16:48:40Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -264,6 +264,42 @@
      "price": 199.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x48-front-6b0236141da11.jpg?v=1795307040"
+    }
+   ]
+  },
+  {
+   "id": "15797935604000",
+   "handle": "blue-vehicle-ferries-art-print-gravel-gum",
+   "title": "Blue Vehicle Ferries Art Print - Gravel & Gum",
+   "caption": "Two bright blue vehicle ferries pulled up side by side at the landing on Moreton Bay, Queensland, photographed by Gravel & Gum.",
+   "published": "2027-01-01T22:05:31+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3787a7e5f83.jpg?v=1798801330",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3787a7e6964.jpg?v=1798801330"
+   ],
+   "variants": [
+    {
+     "id": "69411982147872",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3787a7e5f83.jpg?v=1798801330"
+    },
+    {
+     "id": "69411982180640",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3787a7e6964.jpg?v=1798801330"
     }
    ]
   },
@@ -1426,6 +1462,32 @@
    ]
   },
   {
+   "id": "15797937570080",
+   "handle": "coastal-sandblow-panorama-art-print-gravel-gum",
+   "title": "Coastal Sandblow Panorama Art Print - Gravel & Gum",
+   "caption": "A wide sweep across the crest of a coastal sandblow to the deep blue sea, Rainbow Beach area, Wide Bay, QLD, photographed by Gravel & Gum.",
+   "published": "2027-01-01T22:06:18+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-8x20-front-6b378841cafc9.jpg?v=1798801483"
+   ],
+   "variants": [
+    {
+     "id": "69411988996384",
+     "options": [
+      "Default Title"
+     ],
+     "price": 34.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-8x20-front-6b378841cafc9.jpg?v=1798801483"
+    }
+   ]
+  },
+  {
    "id": "15630646903072",
    "handle": "coastal-sandblow-panorama-canvas-print-gravel-gum",
    "title": "Coastal Sandblow Panorama Canvas Print - Gravel & Gum",
@@ -1576,6 +1638,42 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0a0992bb258.jpg?v=1795819941"
+    }
+   ]
+  },
+  {
+   "id": "15797931966752",
+   "handle": "desert-buttes-at-sunset-art-print-gravel-gum",
+   "title": "Desert Buttes at Sunset Art Print - Gravel & Gum",
+   "caption": "Red sandstone buttes glow in the last light of the day under a long band of cloud, Desert Southwest, USA, photographed by Gravel & Gum.",
+   "published": "2027-01-01T22:05:30+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3787177a37b.jpg?v=1798801185",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3787177addb.jpg?v=1798801185"
+   ],
+   "variants": [
+    {
+     "id": "69411976380704",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3787177a37b.jpg?v=1798801185"
+    },
+    {
+     "id": "69411976413472",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3787177addb.jpg?v=1798801185"
     }
    ]
   },
@@ -2205,6 +2303,32 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0c04fb0c1e1.jpg?v=1795949833"
+    }
+   ]
+  },
+  {
+   "id": "15797943304480",
+   "handle": "inlet-sand-swirls-panorama-art-print-gravel-gum",
+   "title": "Inlet Sand Swirls Panorama Art Print - Gravel & Gum",
+   "caption": "Swirling white sand and turquoise water winding through a tropical inlet, seen from a bush lookout in the Whitsundays, QLD, photographed by Gravel & Gum.",
+   "published": "2027-01-01T22:10:13+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-8x20-front-6b3789493d158.jpg?v=1798801749"
+   ],
+   "variants": [
+    {
+     "id": "69412041490720",
+     "options": [
+      "Default Title"
+     ],
+     "price": 34.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-8x20-front-6b3789493d158.jpg?v=1798801749"
     }
    ]
   },
