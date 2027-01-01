@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:48:40Z",
+ "generated": "2027-01-01T23:51:40Z",
  "source": "https://www.cutpricegadgets.com",
  "tag": "gg-site-only",
  "products": [
@@ -418,6 +418,42 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6b0a125829223.jpg?v=1795822183"
+    }
+   ]
+  },
+  {
+   "id": "15799671488800",
+   "handle": "bridge-into-the-fog-art-print-gravel-gum",
+   "title": "Bridge into the Fog Art Print - Gravel & Gum",
+   "caption": "A red suspension bridge stretching across the strait into a bank of sea fog, the far tower fading into the cloud, San Francisco Bay, California, USA, photographed by Gravel & Gum.",
+   "published": "2027-01-02T10:09:40+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3831f3df445.jpg?v=1798844924",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3831f3e0204.jpg?v=1798844924"
+   ],
+   "variants": [
+    {
+     "id": "69421478379808",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b3831f3df445.jpg?v=1798844924"
+    },
+    {
+     "id": "69421478412576",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b3831f3e0204.jpg?v=1798844924"
     }
    ]
   },
@@ -1390,6 +1426,42 @@
    ]
   },
   {
+   "id": "15799661396256",
+   "handle": "castle-ruin-art-print-gravel-gum",
+   "title": "Castle Ruin Art Print - Gravel & Gum",
+   "caption": "Weathered stone towers of an old castle ruin rising above a green lawn under a wide summer sky, Monmouthshire, Wales, photographed by Gravel & Gum.",
+   "published": "2027-01-02T10:03:04+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Size"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b38304507da5.jpg?v=1798844494",
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b383045087a2.jpg?v=1798844494"
+   ],
+   "variants": [
+    {
+     "id": "69421381779744",
+     "options": [
+      "12″×16″"
+     ],
+     "price": 39.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-12x16-transparent-6b38304507da5.jpg?v=1798844494"
+    },
+    {
+     "id": "69421381812512",
+     "options": [
+      "18″×24″"
+     ],
+     "price": 54.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-18x24-transparent-6b383045087a2.jpg?v=1798844494"
+    }
+   ]
+  },
+  {
    "id": "15748090396960",
    "handle": "castle-ruin-canvas-print-gravel-gum",
    "title": "Castle Ruin Canvas Print - Gravel & Gum",
@@ -1710,6 +1782,32 @@
      "price": 109.95,
      "available": true,
      "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/canvas-_in_-16x24-front-6afe8845bbda4.jpg?v=1795065937"
+    }
+   ]
+  },
+  {
+   "id": "15799658709280",
+   "handle": "desert-mittens-panorama-art-print-gravel-gum",
+   "title": "Desert Mittens Panorama Art Print - Gravel & Gum",
+   "caption": "Red sandstone buttes and mesas rising from the desert under a wide blue sky, Desert Southwest, USA, photographed by Gravel & Gum.",
+   "published": "2027-01-02T10:03:03+11:00",
+   "rank": null,
+   "opener": false,
+   "optionNames": [
+    "Title"
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-8x20-front-6b382fb47ed99.jpg?v=1798844353"
+   ],
+   "variants": [
+    {
+     "id": "69421342523680",
+     "options": [
+      "Default Title"
+     ],
+     "price": 34.95,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/0951/9598/8256/files/enhanced-matte-paper-poster-_in_-8x20-front-6b382fb47ed99.jpg?v=1798844353"
     }
    ]
   },
